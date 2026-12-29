@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RecallSpace - Interactive Memory Vault</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>✦ RecallSpace</h1>
+        <p>Your beautiful moments, safely remembered.</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#memories">My Memories</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <span class="hero-tag">YOUR PERSONAL MEMORY JOURNAL</span>
+
+                <h2>Every Moment Deserves a Memory ✨</h2>
+
+                <p>
+                    Save your happiest moments and
+                    revisit your beautiful memories.
+                </p>
+
+                <button id="addMemoryBtn">
+                    + Create a Memory
+                </button>
+
+                <p class="total">
+                    Total Memories:
+                    <output id="memoryCount">0</output>
+                </p>
+            </div>
+
+        </section>
+
+        <!-- MEMORIES -->
+        <section id="memories">
+
+            <div class="section-heading">
+                <span class="section-tag">YOUR COLLECTION</span>
+                <h2>My Memory Collection</h2>
+                <p>Keep your special moments alive forever.</p>
+            </div>
+
+            <div class="filter-area">
+
+                <input
+                    type="search"
+                    id="searchMemory"
+                    placeholder="🔍 Search your memories..."
+                >
+
+                <select id="filterMemory">
+                    <option value="all">All Memories</option>
+                    <option value="favourite">Favourites</option>
+                </select>
+
+            </div>
+
+            <div id="memoryGallery" class="gallery"></div>
+
+            <p id="emptyMessage">
+                No memories yet. Create your first memory!
+            </p>
+
+        </section>
+
+        <!-- ADD MEMORY POPUP -->
+        <dialog id="memoryDialog">
+
+            <h2 id="dialogTitle">Create New Memory 💜</h2>
+
+            <form id="memoryForm">
+
+                <label for="memoryTitle">Memory Title</label>
+
+                <input
+                    type="text"
+                    id="memoryTitle"
+                    placeholder="Enter memory title"
+                    required
+                >
+
+                <label for="memoryDate">Memory Date</label>
+
+                <input
+                    type="date"
+                    id="memoryDate"
+                    required
+                >
+
+                <label for="memoryCategory">Category</label>
+
+                <select id="memoryCategory">
+
+                    <option>Friends</option>
+                    <option>Family</option>
+                    <option>Travel</option>
+                    <option>Education</option>
+                    <option>Celebration</option>
+                    <option>Other</option>
+
+                </select>
+
+                <label for="memoryMood">
+                    How did you feel during this moment? 💜
+                </label>
+
+                <select id="memoryMood" required>
+
+                    <option value="😊 Happy">😊 Happy</option>
+                    <option value="🥰 Excited">🥰 Excited</option>
+                    <option value="❤️ Grateful">❤️ Grateful</option>
+                    <option value="😢 Emotional">😢 Emotional</option>
+                    <option value="😎 Proud">😎 Proud</option>
+                    <option value="🌸 Peaceful">🌸 Peaceful</option>
+
+                </select>
+
+                <label for="memoryDescription">
+                    Description
+                </label>
+
+                <textarea
+                    id="memoryDescription"
+                    placeholder="Write your memory..."
+                    required
+                ></textarea>
+
+                <label for="memoryImage">
+                    Upload Photograph
+                </label>
+
+                <input
+                    type="file"
+                    id="memoryImage"
+                    accept="image/*"
+                >
+
+                <button type="submit" id="saveBtn">
+                    Save Memory
+                </button>
+
+                <button type="button" id="closeDialog">
+                    Cancel
+                </button>
+
+            </form>
+
+        </dialog>
+
+        <!-- MEMORY CARD TEMPLATE -->
+        <template id="memoryTemplate">
+
+            <article class="memory-card">
+
+                <figure>
+
+                    <img
+                        class="memory-photo"
+                        alt="Memory photograph"
+                    >
+
+                    <figcaption class="memory-caption"></figcaption>
+
+                </figure>
+
+                <div class="card-content">
+
+                    <h3 class="card-title"></h3>
+
+                    <time class="card-date"></time>
+
+                    <p class="card-category"></p>
+
+                    <p class="card-mood"></p>
+
+                    <p class="card-description"></p>
+
+                    <div class="card-actions">
+
+                        <button class="favourite-btn"></button>
+
+                        <button class="edit-btn">
+                            ✎ Edit
+                        </button>
+
+                        <button class="delete-btn">
+                            ✕ Delete
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </template>
+
+        <!-- ABOUT -->
+        <section id="about">
+
+            <div class="section-heading">
+                <span class="section-tag">ABOUT THE PROJECT</span>
+                <h2>About RecallSpace</h2>
+            </div>
+
+            <details>
+                <summary>What is RecallSpace?</summary>
+
+                <p>
+                    RecallSpace is a personal digital memory
+                    journal that helps users preserve special
+                    moments through photographs, dates and stories.
+                </p>
+            </details>
+
+            <details>
+                <summary>How does it work?</summary>
+
+                <p>
+                    Users can create memories, upload pictures,
+                    select their moods, edit their stories and
+                    save their favourite moments.
+                </p>
+            </details>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Made with ♡ | RecallSpace 2026</p>
+        <p class="footer-subtitle">
+            Every memory tells a beautiful story.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

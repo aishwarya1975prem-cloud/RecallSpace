@@ -1,0 +1,458 @@
+
+/* =====================================
+   RECALLSPACE - COMPLETE CSS
+===================================== */
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf7ff;
+    color: #35234e;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+    background: linear-gradient(120deg, #7655c9, #b18be8);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    margin-bottom: 15px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffe2a8;
+}
+
+/* HOME SECTION */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #eee5ff, #ffffff);
+}
+
+.hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.hero-tag,
+.section-tag {
+    display: inline-block;
+    color: #8056c7;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #54358a;
+}
+
+.hero p {
+    margin-bottom: 18px;
+}
+
+.total {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #7655c9;
+}
+
+/* BUTTONS */
+
+button {
+    border: none;
+    background: #8056c7;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #58339b;
+    transform: translateY(-3px);
+}
+
+/* MEMORY SECTION */
+
+#memories,
+#about {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+#memories h2,
+#about h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #54358a;
+}
+
+/* SEARCH AND FILTER */
+
+.filter-area {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+input,
+select,
+textarea {
+    font-family: inherit;
+    padding: 12px;
+    border: 1px solid #cbb8e8;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+    color: #35234e;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #8056c7;
+    box-shadow: 0 0 5px #cbb8e8;
+}
+
+#searchMemory {
+    width: min(90%, 350px);
+}
+
+#filterMemory {
+    min-width: 150px;
+}
+
+/* MEMORY GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(260px, 300px));
+    justify-content: center;
+    gap: 25px;
+    margin: 30px auto;
+    max-width: 1100px;
+    text-align: left;
+}
+
+/* MEMORY CARD */
+
+.memory-card {
+    width: 100%;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #d9ccef;
+    transition: 0.3s;
+}
+
+.memory-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px #cbb8e8;
+}
+
+.memory-card figure {
+    margin: 0;
+}
+
+/* MEMORY PHOTO */
+
+.memory-photo {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #eee5ff;
+    display: block;
+}
+
+.memory-caption {
+    padding: 8px 15px;
+    background: #f1eaff;
+    color: #68449f;
+    font-size: 13px;
+}
+
+.card-content {
+    padding: 18px;
+}
+
+.card-title {
+    color: #6942a6;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.card-date {
+    color: #927caf;
+    font-size: 13px;
+    display: block;
+}
+
+.card-category {
+    color: #7655c9;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* MOOD TRACKER */
+
+.card-mood {
+    display: inline-block;
+    background: #f1eaff;
+    color: #7655c9;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+#memoryMood {
+    background: #faf7ff;
+    cursor: pointer;
+}
+
+.card-description {
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+/* CARD ACTION BUTTONS */
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+.card-actions button {
+    margin: 0;
+}
+
+.favourite-btn {
+    background: #e8a0b5;
+    color: #492037;
+}
+
+.favourite-btn:hover {
+    background: #d46b8b;
+}
+
+.edit-btn {
+    background: #7655c9;
+}
+
+.delete-btn {
+    background: #dc6478;
+}
+
+.delete-btn:hover {
+    background: #b83d55;
+}
+
+/* POPUP DIALOG */
+
+dialog {
+    width: min(90%, 480px);
+    max-height: 90vh;
+    overflow-y: auto;
+    margin: auto;
+    padding: 28px;
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px #0003;
+    background: #ffffff;
+}
+
+dialog::backdrop {
+    background: #24153a99;
+    backdrop-filter: blur(3px);
+}
+
+dialog h2 {
+    color: #6942a6;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+dialog form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+dialog label {
+    font-weight: bold;
+    color: #54358a;
+}
+
+dialog input,
+dialog select,
+dialog textarea {
+    width: 100%;
+}
+
+dialog textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+dialog button {
+    margin-top: 8px;
+}
+
+/* ABOUT SECTION */
+
+details {
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    max-width: 650px;
+    box-shadow: 0 3px 12px #ddd2ef;
+    text-align: left;
+}
+
+details p {
+    margin-top: 12px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #7655c9;
+}
+
+/* EMPTY MESSAGE */
+
+#emptyMessage {
+    text-align: center;
+    margin: 30px;
+    color: #927caf;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: linear-gradient(120deg, #7655c9, #b18be8);
+    color: white;
+    padding: 25px;
+}
+
+.footer-subtitle {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    #memories,
+    #about {
+        padding: 40px 5%;
+    }
+
+    #memories h2,
+    #about h2 {
+        font-size: 25px;
+    }
+
+    .filter-area {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #searchMemory,
+    #filterMemory {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .gallery {
+        grid-template-columns: minmax(0, 360px);
+        justify-content: center;
+    }
+
+    .memory-card {
+        width: 100%;
+    }
+
+    .memory-photo {
+        height: 220px;
+        object-fit: contain;
+    }
+
+    dialog {
+        padding: 20px;
+    }
+}
